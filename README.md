@@ -11,7 +11,9 @@ Download latest release from releases page (https://github.com/frostwolf98765432
 * open powershell and add nuget (package manager for the .NET) "dotnet nuget add source https://api.nuget.org/v3/index.json -n nuget.org"
 * open powershell in the extracted folder. example: ("cd "$env:USERPROFILE\Downloads\chromium-autoupdate-main")
 * in powershell, type: "dotnet publish -c Release"
-* executable file should be "bin\Release\net10.0\win-x64\publish\ > here < "
+* executable file should be "...bin\Release\net10.0\win-x64\publish\ > here < "
+* SHA256checksum: 5c54352d9a5ff642e055bc0b80fd9862ac41ed520462a7f35f531a045bfe40a3  ChromiumUpdater.exe
+# help
 * check logs for error C:\Users\%USERPROFILE%\AppData\Local\ChromiumSnap\update.log
 # License
 This project is licensed under the GNU General Public License v3.0 see the LICENSE.md file for details
