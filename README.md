@@ -1,5 +1,5 @@
 # chromium updater
-Update chromium to the latest snapshot version for Windows
+Updates chromium to the latest snapshot version for Windows
 # description
 If you downloaded Chromium from https://www.chromium.org/getting-involved/download-chromium/#not-as-easy-steps , or from https://www.chromium.org/getting-involved/download-chromium/#easy-point-and-click-for-latest-build , those builds dont have auto update feature. This project aims to update and open latest chromium snapshot version with one click.
 # installing
