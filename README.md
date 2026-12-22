@@ -13,7 +13,7 @@ Download latest release from releases page (https://github.com/frostwolf98765432
 * in powershell, type: "dotnet publish -c Release"
 * executable file should be "...bin\Release\net10.0\win-x64\publish\ > here < "
 * Extra note: To ensure that the generated hash checksums match those published in the releases, use .NET SDK version 10.0.405.
-Please note that publishing as a single-file executable (<PublishSingleFile>true</PublishSingleFile>) may result in different hash checksums depending on the build environment, such as the machine or file path used during compilation.
+Please note that publishing as a single-file executable "PublishSingleFile-true..." may result in different hash checksums depending on the build environment, such as the machine or file path used during compilation.
 # help
 * check logs for error C:\Users\%USERPROFILE%\AppData\Local\ChromiumSnap\update.log
 # License
